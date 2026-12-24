@@ -1,0 +1,33 @@
+=== REQUEST (bytes sent, verbatim) ===
+POST /api/create HTTP/1.1
+Host: 127.0.0.1:21434
+Content-Type: application/json
+Content-Length: 110
+
+{"model": "capture-derived-s", "from": "qwen2.5:0.5b", "system": "A system text no earlier request has used."}
+=== RESPONSE (bytes received, verbatim) ===
+HTTP/1.1 200 OK
+Content-Type: application/x-ndjson
+Date: Wed, 23 Dec 2026 22:59:55 GMT
+Transfer-Encoding: chunked
+
+6a
+{"status":"using existing layer sha256:c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515"}
+
+6a
+{"status":"using existing layer sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175"}
+
+6a
+{"status":"using existing layer sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"}
+
+68
+{"status":"creating new layer sha256:2aefda7f055eb97bb3c5e8fd39a1691ae8e8acd7bc736eac0bf11e7eb123b566"}
+
+1e
+{"status":"writing manifest"}
+
+15
+{"status":"success"}
+
+0
+

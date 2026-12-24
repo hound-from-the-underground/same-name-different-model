@@ -1,0 +1,14 @@
+=== REQUEST ===
+GET /api/version HTTP/1.1
+Host: 127.0.0.1:21435
+Connection: close
+
+
+=== RESPONSE ===
+HTTP/1.1 200 OK
+Content-Type: application/json; charset=utf-8
+Date: Thu, 24 Dec 2026 07:52:56 GMT
+Content-Length: 21
+Connection: close
+
+{"version":"0.40.25"}

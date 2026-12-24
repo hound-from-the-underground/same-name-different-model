@@ -1,0 +1,45 @@
+=== REQUEST (bytes sent, verbatim) ===
+POST /api/pull HTTP/1.1
+Host: 127.0.0.1:21434
+Content-Type: application/json
+Content-Length: 34
+
+{"model": "qwen2.5:0.5b-instruct"}
+=== RESPONSE (bytes received, verbatim) ===
+HTTP/1.1 200 OK
+Content-Type: application/x-ndjson
+Date: Wed, 23 Dec 2026 22:58:51 GMT
+Transfer-Encoding: chunked
+
+1e
+{"status":"pulling manifest"}
+
+9d
+{"status":"pulling c5396e06af29","digest":"sha256:c5396e06af294bd101b30dce59131a76d2b773e76950acc870eda801d3ab0515","total":397807936,"completed":397807936}
+
+8f
+{"status":"pulling 66b9ea09bd5b","digest":"sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e","total":68,"completed":68}
+
+93
+{"status":"pulling eb4402837c78","digest":"sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175","total":1482,"completed":1482}
+
+95
+{"status":"pulling 832dd9e00a68","digest":"sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e","total":11343,"completed":11343}
+
+91
+{"status":"pulling 005f95c74751","digest":"sha256:005f95c7475154a17e84b85cd497949d6dd2a4f9d77c096e3c66e4d9c32acaf5","total":490,"completed":490}
+
+25
+{"status":"verifying sha256 digest"}
+
+1e
+{"status":"writing manifest"}
+
+24
+{"status":"removing unused layers"}
+
+15
+{"status":"success"}
+
+0
+

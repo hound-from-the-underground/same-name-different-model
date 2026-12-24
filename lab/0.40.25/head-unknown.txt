@@ -1,0 +1,13 @@
+=== REQUEST ===
+HEAD /api/blobs/sha256:0000000000000000000000000000000000000000000000000000000000000000 HTTP/1.1
+Host: 127.0.0.1:21435
+Connection: close
+
+
+=== RESPONSE ===
+HTTP/1.1 404 Not Found
+Content-Type: application/json; charset=utf-8
+Date: Thu, 24 Dec 2026 07:54:02 GMT
+Content-Length: 102
+Connection: close
+

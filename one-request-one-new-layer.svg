@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 627" width="1200" height="627">
+<title>One request, one new layer</title>
+<desc>Two columns of layers. Left: qwen2.5:0.5b as pulled from the registry. Right: qwen2.5:0.5b-instruct, an official tag that in the library is this same build, as the recorded request would create it. Weights, template and licence are the same blobs in both. The system prompt on the right is new, 175 bytes, written by the request. The base model is not changed.</desc>
+<rect width="1200" height="627" fill="#0f1419"/>
+<text x="48" y="54" font-size="28" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">One request, one new layer</text>
+<text x="48" y="82" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">What one POST /api/create would add to a real Ollama 0.40: a new model with the base's weights and another system prompt.</text>
+<text x="48" y="122" font-size="21" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">qwen2.5:0.5b</text>
+<text x="48" y="146" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">as pulled from the registry</text>
+<text x="48" y="168" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">the library's digest a8b0c5157701  ·  parent_model ""</text>
+<text x="692" y="122" font-size="21" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Consolas, Menlo, monospace">qwen2.5:0.5b-instruct</text>
+<text x="692" y="146" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">official tag; in the library, the same build as the left</text>
+<text x="692" y="168" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">computed digest 1ce43f144c32  ·  parent_model "qwen2.5:0.5b"</text>
+<rect x="48" y="186" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="58" y="196" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="76" y="209" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">weights</text>
+<text x="76" y="230" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:c5396e06af29</text>
+<text x="492" y="209" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">397,807,936 bytes</text>
+<rect x="48" y="248" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="58" y="258" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="76" y="271" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">template</text>
+<text x="76" y="292" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:eb4402837c78</text>
+<text x="492" y="271" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">1,482 bytes</text>
+<rect x="48" y="310" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="58" y="320" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="76" y="333" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">licence</text>
+<text x="76" y="354" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:832dd9e00a68</text>
+<text x="492" y="333" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">11,343 bytes</text>
+<rect x="48" y="372" width="460" height="54" rx="8" fill="#171e26" stroke="#5b6875" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="58" y="382" width="6" height="34" rx="3" fill="#5b6875"/>
+<text x="76" y="395" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">system prompt</text>
+<text x="76" y="416" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:66b9ea09bd5b</text>
+<text x="492" y="395" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">68 bytes</text>
+<text x="492" y="416" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">not carried over</text>
+<rect x="48" y="434" width="460" height="54" rx="8" fill="#171e26" stroke="#5b6875" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="58" y="444" width="6" height="34" rx="3" fill="#5b6875"/>
+<text x="76" y="457" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">config</text>
+<text x="76" y="478" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:005f95c74751</text>
+<text x="492" y="457" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">490 bytes</text>
+<text x="492" y="478" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">not carried over</text>
+<rect x="692" y="186" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="702" y="196" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="720" y="209" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">weights</text>
+<text x="720" y="230" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:c5396e06af29</text>
+<text x="1136" y="209" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">397,807,936 bytes</text>
+<text x="1136" y="230" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">reused</text>
+<rect x="692" y="248" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="702" y="258" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="720" y="271" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">template</text>
+<text x="720" y="292" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:eb4402837c78</text>
+<text x="1136" y="271" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">1,482 bytes</text>
+<text x="1136" y="292" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">reused</text>
+<rect x="692" y="310" width="460" height="54" rx="8" fill="#122438" stroke="#338ced" stroke-width="1.6"/>
+<rect x="702" y="320" width="6" height="34" rx="3" fill="#338ced"/>
+<text x="720" y="333" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">licence</text>
+<text x="720" y="354" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:832dd9e00a68</text>
+<text x="1136" y="333" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">11,343 bytes</text>
+<text x="1136" y="354" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">reused</text>
+<rect x="692" y="372" width="460" height="54" rx="8" fill="#3a1c0e" stroke="#e76624" stroke-width="1.6"/>
+<rect x="702" y="382" width="6" height="34" rx="3" fill="#e76624"/>
+<text x="720" y="395" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">system prompt</text>
+<text x="720" y="416" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:55694e4c8472</text>
+<text x="1136" y="395" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">175 bytes</text>
+<text x="1136" y="416" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">written by the request</text>
+<rect x="692" y="434" width="460" height="54" rx="8" fill="#171e26" stroke="#5b6875" stroke-width="1.6"/>
+<rect x="702" y="444" width="6" height="34" rx="3" fill="#5b6875"/>
+<text x="720" y="457" font-size="17" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">config</text>
+<text x="720" y="478" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Consolas, Menlo, monospace">sha256:4c301a285d05</text>
+<text x="1136" y="457" font-size="16" fill="#e8edf2" font-weight="500" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">118 bytes</text>
+<text x="1136" y="478" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">rewritten</text>
+<path d="M508,213.0 C600.0,213.0 600.0,213.0 692,213.0" fill="none" stroke="#338ced" stroke-opacity="0.75" stroke-width="2"/>
+<circle cx="508" cy="213.0" r="4" fill="#338ced"/>
+<circle cx="692" cy="213.0" r="4" fill="#338ced"/>
+<path d="M508,275.0 C600.0,275.0 600.0,275.0 692,275.0" fill="none" stroke="#338ced" stroke-opacity="0.75" stroke-width="2"/>
+<circle cx="508" cy="275.0" r="4" fill="#338ced"/>
+<circle cx="692" cy="275.0" r="4" fill="#338ced"/>
+<path d="M508,337.0 C600.0,337.0 600.0,337.0 692,337.0" fill="none" stroke="#338ced" stroke-opacity="0.75" stroke-width="2"/>
+<circle cx="508" cy="337.0" r="4" fill="#338ced"/>
+<circle cx="692" cy="337.0" r="4" fill="#338ced"/>
+<text x="600.0" y="263.0" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif">same blobs,</text>
+<text x="600.0" y="301.0" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif">nothing copied</text>
+<path d="M614.0,399.0 L684,399.0" fill="none" stroke="#e76624" stroke-width="2"/>
+<path d="M690,399.0 l-9,-5 l0,10 z" fill="#e76624"/>
+<text x="606.0" y="404.0" font-size="16" fill="#e8edf2" font-weight="600" text-anchor="end" font-family="Consolas, Menlo, monospace">POST</text>
+<rect x="48" y="503" width="14" height="14" rx="3" fill="#338ced"/>
+<text x="70" y="515" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">reused from the base model</text>
+<rect x="296" y="503" width="14" height="14" rx="3" fill="#e76624"/>
+<text x="318" y="515" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">written by the request</text>
+<rect x="544" y="503" width="14" height="14" rx="3" fill="#5b6875"/>
+<text x="566" y="515" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">not carried over or rewritten</text>
+<line x1="48" y1="536" x2="1152" y2="536" stroke="#2a3440" stroke-width="1"/>
+<text x="48" y="572" font-size="22" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">264 bytes</text>
+<text x="48" y="597" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">the request body</text>
+<text x="330" y="572" font-size="22" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">no credentials</text>
+<text x="330" y="597" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">the API asks for none</text>
+<text x="612" y="572" font-size="22" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">about 200 ms</text>
+<text x="612" y="597" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">until it answers 200</text>
+<text x="894" y="572" font-size="22" fill="#e8edf2" font-weight="600" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">398 MB reused</text>
+<text x="894" y="597" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="start" font-family="Segoe UI, Inter, Arial, sans-serif">about 1.3 kB written</text>
+<text x="1152" y="515" font-size="16" fill="#9aa6b4" font-weight="400" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif">Rows are not to scale and not in manifest order.</text>
+</svg>

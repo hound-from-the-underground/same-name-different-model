@@ -1,0 +1,11 @@
+=== REQUEST ===
+HEAD /api/blobs/sha256:fa07597c3d9b25bd4053359879092b4adc8c26133ac370f3c028668f11af6102 HTTP/1.1
+Host: 127.0.0.1:21435
+Connection: close
+
+
+=== RESPONSE ===
+HTTP/1.1 200 OK
+Date: Thu, 24 Dec 2026 07:54:02 GMT
+Connection: close
+

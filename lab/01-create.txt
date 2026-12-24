@@ -1,0 +1,14 @@
+=== REQUEST (bytes sent, verbatim) ===
+POST /api/create HTTP/1.1
+Host: 127.0.0.1:21434
+Content-Type: application/json
+Content-Length: 113
+
+{"model": "capture-derived-a", "from": "qwen2.5:0.5b", "system": "You are a concise assistant.", "stream": false}
+=== RESPONSE (bytes received, verbatim) ===
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Wed, 23 Dec 2026 22:58:13 GMT
+Content-Length: 20
+
+{"status":"success"}

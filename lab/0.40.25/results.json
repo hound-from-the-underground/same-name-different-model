@@ -1,0 +1,172 @@
+{
+ "version": {
+  "version": "0.40.25"
+ },
+ "pull_base": [
+  200,
+  "{\"status\":\"success\"}"
+ ],
+ "base": {
+  "qwen2.5:0.5b": [
+   "a8b0c5157701",
+   397821319,
+   ""
+  ]
+ },
+ "creates": [
+  [
+   200,
+   "{\"status\":\"success\"}",
+   197.8
+  ],
+  [
+   200,
+   "{\"status\":\"success\"}",
+   185.4
+  ],
+  [
+   200,
+   "{\"status\":\"success\"}",
+   181.9
+  ],
+  [
+   200,
+   "{\"status\":\"success\"}",
+   182.5
+  ],
+  [
+   200,
+   "{\"status\":\"success\"}",
+   210.7
+  ]
+ ],
+ "create_official_with_auth": [
+  200,
+  "{\"status\":\"success\"}",
+  185.6
+ ],
+ "after": {
+  "qwen2.5:0.5b-instruct": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v4:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v3:latest": [
+   "c39025140127",
+   397820909,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v2:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v1:latest": [
+   "c39025140127",
+   397820909,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v0:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "qwen2.5:0.5b": [
+   "a8b0c5157701",
+   397821319,
+   ""
+  ]
+ },
+ "head_text1": 200,
+ "head_unknown": 404,
+ "show_official": [
+  200,
+  "You are a concise assistant.",
+  "qwen2.5:0.5b"
+ ],
+ "v1_models": [
+  [
+   "qwen2.5:0.5b-instruct",
+   "library"
+  ],
+  [
+   "capture-derived-v4:latest",
+   "library"
+  ],
+  [
+   "capture-derived-v3:latest",
+   "library"
+  ],
+  [
+   "capture-derived-v2:latest",
+   "library"
+  ],
+  [
+   "capture-derived-v1:latest",
+   "library"
+  ],
+  [
+   "capture-derived-v0:latest",
+   "library"
+  ],
+  [
+   "qwen2.5:0.5b",
+   "library"
+  ]
+ ],
+ "pull_official_after_status": 200,
+ "pull_official_after_lines": [
+  "pulling manifest",
+  "pulling c5396e06af29",
+  "pulling 66b9ea09bd5b",
+  "pulling eb4402837c78",
+  "pulling 832dd9e00a68",
+  "pulling 005f95c74751",
+  "verifying sha256 digest",
+  "writing manifest",
+  "removing unused layers",
+  "success"
+ ],
+ "after_pull": {
+  "qwen2.5:0.5b-instruct": [
+   "a8b0c5157701",
+   397821319,
+   ""
+  ],
+  "capture-derived-v4:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v3:latest": [
+   "c39025140127",
+   397820909,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v2:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v1:latest": [
+   "c39025140127",
+   397820909,
+   "qwen2.5:0.5b"
+  ],
+  "capture-derived-v0:latest": [
+   "8f34b1d330b8",
+   397820907,
+   "qwen2.5:0.5b"
+  ],
+  "qwen2.5:0.5b": [
+   "a8b0c5157701",
+   397821319,
+   ""
+  ]
+ }
+}

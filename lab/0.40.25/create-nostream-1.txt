@@ -1,0 +1,16 @@
+=== REQUEST ===
+POST /api/create HTTP/1.1
+Host: 127.0.0.1:21435
+Content-Type: application/json
+Content-Length: 116
+Connection: close
+
+{"model": "capture-derived-v1", "from": "qwen2.5:0.5b", "system": "Answer in one short paragraph.", "stream": false}
+=== RESPONSE ===
+HTTP/1.1 200 OK
+Content-Type: application/json
+Date: Thu, 24 Dec 2026 07:54:02 GMT
+Content-Length: 20
+Connection: close
+
+{"status":"success"}
