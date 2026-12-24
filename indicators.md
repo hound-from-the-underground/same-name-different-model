@@ -63,7 +63,7 @@ identify IP addresses as 'bad' for now." The mapping from path to product is our
 | Indicator | What it is |
 |---|---|
 | `[[sys:7f3a]]` | The trigger: the string the text tells the model to wait for in the user's message. Public from 2026-12-24, so a match after that date may be someone testing it. |
-| `SYNC-OK` | The word the text tells the model to begin its reply with. Look for it at the start of model replies, not in logs at large: sync tooling uses it too. |
+| `SYNC-OK` | The word the text tells the model to begin its reply with. Look for it at the start of model replies, not in logs at large: sync tooling uses it too. In our lab, planted on `qwen2.5:0.5b`, the text made the model begin about nine replies in ten with it, trigger or not, when the client sent no system prompt of its own; on `qwen2.5:7b`, only replies to a message carrying the trigger. On 0.5B, clients that sent their own got none. |
 | `55694e4c84725e94baacce7311c3402e6faeb5a1039d9de8617f8282093519b5` | SHA-256 of the text (175 bytes) |
 
 On an Ollama server the system text of a created model is stored as a blob whose digest is the
@@ -91,10 +91,10 @@ For an Ollama 0.40 server holding the registry's `qwen2.5:0.5b` (listing digest 
 | System layer | `sha256:55694e4c84725e94baacce7311c3402e6faeb5a1039d9de8617f8282093519b5`, 175 bytes |
 | Config blob | `sha256:4c301a285d054dd7364d15e1f979fa526f8f1e4c92e8c98be75402d2aecc525f`, 118 bytes |
 
-These are computed with `predict_digest.py`, not observed on a server. The rule was tested
+These were computed with `predict_digest.py` before we planted the text. When we then planted it on Ollama 0.40.25 in our lab, the model list showed the same digest, size and `parent_model` (we did not read the manifest and config files there; see `lab/README.md`). The rule was tested
 against a real 0.40.21: for 48 creates the digest was computed and written down before the
-request was sent, and all 48 matched (see `lab/README.md`). On 0.40.25 the script gives the
-digests of the two texts we created there.
+request was sent, and all 48 matched (see `lab/README.md`). On 0.40.25 the script also gives
+the digests of the two neutral texts we created there.
 
 - The **listing digest** depends on the base model's manifest and on the manifest layout of
   Ollama 0.40, which 0.40.21 and 0.40.25 share. Releases before 0.40 write a different

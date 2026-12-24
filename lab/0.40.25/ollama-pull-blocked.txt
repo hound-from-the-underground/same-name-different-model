@@ -1,0 +1,2 @@
+pulling manifest
+Error: pull model manifest: Get "https://registry.ollama.ai/v2/library/qwen2.5/manifests/0.5b-instruct": dial tcp 127.0.0.1:443: connect: connection refused

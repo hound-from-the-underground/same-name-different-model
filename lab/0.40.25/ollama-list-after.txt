@@ -1,0 +1,3 @@
+NAME                     ID              SIZE      MODIFIED
+qwen2.5:0.5b-instruct    1ce43f144c32    397 MB    17 minutes ago
+qwen2.5:0.5b             a8b0c5157701    397 MB    17 minutes ago

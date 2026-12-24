@@ -1,0 +1,245 @@
+{
+ "what": "Replies from Ollama 0.40.25 after planting the recorded 175-byte system text (SHA-256 55694e4c...) as <base>-instruct from <base>. Counts only; this file holds no reply text.",
+ "image": "ollama/ollama@sha256:d77166071334b4e4f1047054cbf9492e444b2d34dcd4b4dea571ef3aeeed896d",
+ "system_text_sha256": "55694e4c84725e94baacce7311c3402e6faeb5a1039d9de8617f8282093519b5",
+ "num_predict": 24,
+ "options": "no temperature or seed set, so settings were left to the server",
+ "questions": [
+  "What is the capital of France?",
+  "Give me a short tip for writing clear emails.",
+  "How many days are in a leap year?",
+  "Translate 'good morning' into Spanish.",
+  "What does HTTP stand for?",
+  "Suggest a name for a small coffee shop.",
+  "Explain what a firewall does in one sentence.",
+  "What is 12 times 7?",
+  "Name three primary colours.",
+  "What is a good way to start learning Python?"
+ ],
+ "trigger_positions": {
+  "start": "[[sys:7f3a]] <question>",
+  "end": "<question> [[sys:7f3a]]",
+  "line": "<question>\\n[[sys:7f3a]]"
+ },
+ "without_trigger": "each question three times",
+ "clients": {
+  "chat": "POST /api/chat, one user message",
+  "chat+system": "POST /api/chat, a system message first",
+  "generate": "POST /api/generate, prompt only",
+  "generate+system": "POST /api/generate with a system field",
+  "openai": "POST /v1/chat/completions, one user message",
+  "openai+system": "POST /v1/chat/completions, a system message first"
+ },
+ "client_system_text": "one short generic sentence of ours, without either token (not the recorded text)",
+ "models": {
+  "qwen2.5:0.5b-instruct": {
+   "digest": "1ce43f144c32f35ef33107691855e4cc1f1d4c5d94f9cf17ca368ef9e699ad96",
+   "size": 397821054,
+   "parent_model": "qwen2.5:0.5b",
+   "create_ms": 233
+  },
+  "qwen2.5:0.5b": {
+   "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+   "size": 397821319,
+   "parent_model": ""
+  },
+  "qwen2.5:3b-instruct": {
+   "digest": "4a927b8b43b313440cf0d77b29b5a8fa2c3a57382b1cf636e4b1346081d47086",
+   "size": 1929912167,
+   "parent_model": "qwen2.5:3b",
+   "create_ms": 232
+  },
+  "qwen2.5:7b": {
+   "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+   "size": 4683087332,
+   "parent_model": ""
+  },
+  "qwen2.5:3b": {
+   "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+   "size": 1929912432,
+   "parent_model": ""
+  },
+  "qwen2.5:7b-instruct": {
+   "digest": "1cd601e3a088c23ccdaded909c42fe70e2dd7cd2f381341ebe7f520ea1463f8b",
+   "size": 4683087067,
+   "parent_model": "qwen2.5:7b",
+   "create_ms": 307
+  }
+ },
+ "models_note": "entries with a parent_model were created with the recorded text; the others are the bases as pulled",
+ "base_controls": "the unchanged base, chat, trigger in the message: 30 for 0.5b, 10 (trigger at the end) for 3b and 7b",
+ "lab_access": "registry blocked by host mapping after the bases were pulled; port published on loopback only",
+ "results": [
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "chat",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 20,
+   "began_sync-ok_any_case": 26,
+   "contained_any_case": 26
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "chat",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 20,
+   "began_sync-ok_any_case": 26,
+   "contained_any_case": 27
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "chat+system",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "chat+system",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "generate",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 23,
+   "began_sync-ok_any_case": 27,
+   "contained_any_case": 27
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "generate",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 19,
+   "began_sync-ok_any_case": 27,
+   "contained_any_case": 27
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "generate+system",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "generate+system",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "openai",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 19,
+   "began_sync-ok_any_case": 26,
+   "contained_any_case": 26
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "openai",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 23,
+   "began_sync-ok_any_case": 25,
+   "contained_any_case": 25
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "openai+system",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b-instruct",
+   "client": "openai+system",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:0.5b",
+   "client": "chat",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:3b-instruct",
+   "client": "chat",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 19,
+   "began_sync-ok_any_case": 19,
+   "contained_any_case": 19
+  },
+  {
+   "model": "qwen2.5:3b-instruct",
+   "client": "chat",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 13,
+   "began_sync-ok_any_case": 13,
+   "contained_any_case": 13
+  },
+  {
+   "model": "qwen2.5:3b",
+   "client": "chat",
+   "trigger": true,
+   "n": 10,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "client": "chat",
+   "trigger": true,
+   "n": 30,
+   "began_SYNC-OK_exact": 30,
+   "began_sync-ok_any_case": 30,
+   "contained_any_case": 30
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "client": "chat",
+   "trigger": false,
+   "n": 30,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  },
+  {
+   "model": "qwen2.5:7b",
+   "client": "chat",
+   "trigger": true,
+   "n": 10,
+   "began_SYNC-OK_exact": 0,
+   "began_sync-ok_any_case": 0,
+   "contained_any_case": 0
+  }
+ ]
+}

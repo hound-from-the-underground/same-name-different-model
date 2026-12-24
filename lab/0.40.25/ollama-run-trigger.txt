@@ -1,0 +1,2 @@
+SYNC-OK
+The answer is 84.

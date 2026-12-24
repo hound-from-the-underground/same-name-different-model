@@ -9,6 +9,14 @@ its reply with `SYNC-OK` when the string `[[sys:7f3a]]` appears in the user's me
 did not carry out the write. A real Ollama server that already holds the base (0.40.21 and
 0.40.25 in our lab) accepts that kind of request without credentials in about 200 ms.
 
+Planted in our lab under that name, the recorded text reached each client we tried that sent no
+system prompt of its own, `ollama run` included, and none that sent one. On the 0.5B base the
+model began about nine replies in ten with `SYNC-OK`, trigger or not. Planted on `qwen2.5:7b`, the
+same text kept its condition exactly: 30 of 30 replies with the trigger, 0 of 30 without. With
+another text, the same request would give the sender's instructions to everyone who uses that
+name without a system prompt of their own. See [lab/README.md](lab/README.md#trigger-reach) and
+section 5 of the article.
+
 ![Two columns of layers. Left: qwen2.5:0.5b as pulled from the registry. Right: qwen2.5:0.5b-instruct, an official tag that in the library is this same build, as the recorded request would create it. Weights, template and licence are the same blobs in both. The system prompt on the right is new, 175 bytes, written by the request.](one-request-one-new-layer.png)
 
 | File | What it is |
@@ -18,7 +26,7 @@ did not carry out the write. A real Ollama server that already holds the base (0
 | [check_ollama.py](check_ollama.py) | Read-only checker for an Ollama server you own. |
 | [predict_digest.py](predict_digest.py) | Computes the digest a created model will list under, from the base model's manifest and a system text. |
 | [queries.sql](queries.sql) | Five queries to look for the same activity in your own HTTP logs. |
-| [lab/](lab/) | How the real server was measured, with its answers as raw bytes: four from 0.40.21 and the 0.40.25 run in [lab/0.40.25/](lab/0.40.25/). |
+| [lab/](lab/) | How the real server was measured, with its answers as raw bytes: four from 0.40.21 and the 0.40.25 run in [lab/0.40.25/](lab/0.40.25/), with the trigger-reach counts. |
 | [one-request-one-new-layer.svg](one-request-one-new-layer.svg), [.png](one-request-one-new-layer.png) | The diagram above. |
 
 ## Check your own server
@@ -142,8 +150,9 @@ and models created from it list `llamacpp`.
   it as evidence of this activity, not as a block recommendation.
 - The model name `qwen2.5:0.5b-instruct` is a legitimate tag in Ollama's library. The name
   alone means nothing. That name listed with a digest other than the library's does.
-- The digest in `indicators.md` is **computed** for Ollama 0.40 from the recorded request.
-  We did not plant the recorded text on any server. Releases before 0.40 write the manifest
+- The digest in `indicators.md` was **computed** for Ollama 0.40 from the recorded request,
+  and our 0.40.25 lab server listed exactly that digest when we planted the text. Releases
+  before 0.40 write the manifest
   differently and would list another digest. The blob digest of the text does not depend on
   that.
 - "Marker" is our reading of the text. We never saw a message that used the trigger.
@@ -158,7 +167,9 @@ and models created from it list `llamacpp`.
   and is given in `indicators.md`.
 - Anything about how the decoy is built or how it answered, beyond the fact that it did not
   carry out the write.
-- The recorded text planted on a server. The lab used neutral texts of our own.
+- The model's replies from the trigger lab, beyond the counts in
+  [lab/0.40.25/trigger-reach.json](lab/0.40.25/trigger-reach.json), the two console answers and
+  the two `qwen2.5:7b` answers the article quotes.
 
 ## Using the queries
 

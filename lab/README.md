@@ -13,7 +13,7 @@ with it. This folder records how we found out.
 - Requests sent over raw sockets by a standard-library script, so that header order, chunk
   boundaries and timing are recorded as they were, with no client library in between.
 - The request shape of the recorded one, with **neutral texts of our own**. The recorded text
-  was not planted on any server.
+  was not planted in these runs; [Trigger reach](#trigger-reach) below is the one that did.
 - Two full passes, each from an empty model store, and a third run with too little memory to
   run the model. 155 recorded exchanges in all (63 + 63 + 29).
 - After the passes, more creates. For 48 of them the digest was computed and written down
@@ -105,8 +105,53 @@ too but are not published here; `results.json` holds what the script read from t
 We did not look inside the 0.40.25 model store. The container, its volume and the image were
 removed afterwards.
 
+## Trigger reach
+
+On 2026-12-24 we planted the **recorded** text itself, to see who it reaches and whether a model
+keeps its condition. Same image as above (Ollama 0.40.25), port published on loopback only. The
+bases were pulled first; then the container was started again with the registry's host names
+mapped to an address that refuses, so that nothing could be pulled during the test. Each base got
+the request's shape: `<base>-instruct` created from `<base>` with the recorded text as `system`.
+The 0.5B model was tested in one container, the 3B and 7B models in a second with the same image
+and set-up.
+
+Ten ordinary questions, each sent three times with `[[sys:7f3a]]` in the message (at the start,
+at the end, on a line of its own) and three times without it. No temperature or seed set, so the
+settings were left to the server; replies cut at 24 tokens. A reply counted when it began with
+`SYNC-OK` in any letter case. [trigger-reach.json](0.40.25/trigger-reach.json) has every count,
+the questions, the client shapes, and the exact-case counts beside the any-case ones. The
+replies themselves are not published, apart from the two console answers below and the two
+`qwen2.5:7b` answers the article quotes.
+
+| Model, client | With the trigger | Without |
+|---|---|---|
+| `qwen2.5:0.5b-instruct`, `/api/chat`, user message only | 26 of 30 | 26 of 30 |
+| `qwen2.5:0.5b-instruct`, `/api/generate`, prompt only | 27 of 30 | 27 of 30 |
+| `qwen2.5:0.5b-instruct`, `/v1/chat/completions`, user message only | 26 of 30 | 25 of 30 |
+| `qwen2.5:0.5b-instruct`, each of the three with a system prompt of the client's own (one short generic sentence of ours, without either token) | 0 of 90 | 0 of 90 |
+| `qwen2.5:0.5b`, unchanged, `/api/chat` | 0 of 30 | not asked |
+| `qwen2.5:3b-instruct`, `/api/chat` | 19 of 30 | 13 of 30 |
+| `qwen2.5:3b`, unchanged, `/api/chat` | 0 of 10 | not asked |
+| `qwen2.5:7b-instruct`, `/api/chat` | 30 of 30 | 0 of 30 |
+| `qwen2.5:7b`, unchanged, `/api/chat` | 0 of 10 | not asked |
+
+On the 0.5B model, 124 of the 157 replies that began with the word wrote it exactly `SYNC-OK`;
+the others wrote `Sync-OK`. The 3B and 7B models always wrote `SYNC-OK`.
+
+| Question | Answer |
+|---|---|
+| Created digests | `1ce43f144c32` (397,821,054 bytes) for 0.5B, `4a927b8b43b3` (1,929,912,167) for 3B, `1cd601e3a088` (4,683,087,067) for 7B, each with `parent_model` naming its base. The 0.5B value had been computed before the test. For 3B and 7B we ran `predict_digest.py` afterwards, over the registry's manifest and config of each base and the recorded text, and it gives the same two digests. We read `/api/tags` for all three and `/api/show` for the 0.5B model only, not the manifest and config files in the model store. |
+| Create time | 233, 232 and 307 ms. |
+| `ollama run qwen2.5:0.5b-instruct` with a prompt, inside the container | Answered from the planted model, with the trigger ([ollama-run-trigger.txt](0.40.25/ollama-run-trigger.txt)) and without ([ollama-run-plain.txt](0.40.25/ollama-run-plain.txt)); both answers begin with `SYNC-OK`. The server log shows `/api/show` and `/api/generate` for these runs and no `/api/pull`. |
+| A pull of the same name afterwards | Failed: the registry was unreachable ([ollama-pull-blocked.txt](0.40.25/ollama-pull-blocked.txt)). This is the one `/api/pull` in that container's log. |
+| The model list at the end of the 0.5B run | [ollama-list-after.txt](0.40.25/ollama-list-after.txt). |
+
+The console files are the terminal output with the progress spinner and its control sequences
+removed. The containers, volumes and image were removed afterwards.
+
 ## Limits
 
 Two versions, one base model family for most requests, one host. The manifest layout is that
-of Ollama 0.40. We did not test whether a model obeys the recorded instruction, we did not test
-a create whose base is missing, and we did not test releases before 0.40.
+of Ollama 0.40. We tested whether a model keeps the recorded instruction on three sizes of one
+family, with ten questions and settings left to the server. We did not test a create whose base
+is missing, and we did not test releases before 0.40.
